@@ -1,0 +1,50 @@
+# Configuration commune aux environnements dev et prod.
+# Ne pas lancer seul : utiliser `make dev` / `make prod` (voir README.md),
+# qui ajoutent docker-compose.dev.yml ou docker-compose.prod.yml.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-idef}
+      POSTGRES_USER: ${POSTGRES_USER:-idef}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-idef}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-idef}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET manquant}
+      APP_URL: ${APP_URL:-http://localhost:5173}
+      COOKIE_SECURISE: ${COOKIE_SECURISE:-false}
+      DOSSIER_MEDIAS: /data/medias
+      SUPERADMIN_IDENTIFIANT: ${SUPERADMIN_IDENTIFIANT:-}
+      SUPERADMIN_MOT_DE_PASSE: ${SUPERADMIN_MOT_DE_PASSE:-}
+      LIMITE_IMAGE_MO: ${LIMITE_IMAGE_MO:-20}
+      LIMITE_VIDEO_MO: ${LIMITE_VIDEO_MO:-5120}
+      LIMITE_AUDIO_MO: ${LIMITE_AUDIO_MO:-1024}
+      LIMITE_AUTRE_MO: ${LIMITE_AUTRE_MO:-1024}
+      CORBEILLE_JOURS: ${CORBEILLE_JOURS:-30}
+      DONNEES_DEMO: ${DONNEES_DEMO:-false}
+    volumes:
+      - medias:/data/medias
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      - backend
+
+volumes:
+  db_data:
+  medias:

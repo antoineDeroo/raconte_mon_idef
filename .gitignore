@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.dev
+.env.prod
+backend/donnees/
+*.log
+.DS_Store
+qrcode.png

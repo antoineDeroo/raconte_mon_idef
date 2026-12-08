@@ -1,0 +1,350 @@
+{
+  "_locale": "fr-FR",
+  "_nomLangue": "Français",
+
+  "app": {
+    "nom": "Raconte mon Idef"
+  },
+
+  "commun": {
+    "ajouter": "Ajouter",
+    "annuler": "Annuler",
+    "chargement": "Chargement…",
+    "deconnexion": "Se déconnecter",
+    "enregistrer": "Enregistrer",
+    "pasDeDroitImage": "Pas de droit à l'image",
+    "precedent": "Précédent",
+    "retirer": "Retirer",
+    "supprimer": "Supprimer"
+  },
+
+  "dates": {
+    "periode": "du {debut} au {fin}",
+    "depuis": "depuis le {debut}"
+  },
+
+  "duree": {
+    "ans": { "un": "{n} an", "plusieurs": "{n} ans" },
+    "mois": { "un": "{n} mois", "plusieurs": "{n} mois" },
+    "jours": { "un": "{n} jour", "plusieurs": "{n} jours" }
+  },
+
+  "roles": {
+    "encadrant": "Encadrant",
+    "admin": "Admin",
+    "superadmin": "Superadmin"
+  },
+
+  "connexion": {
+    "accroche": "Les souvenirs de ton passage à l'Idef",
+    "ongletEnfant": "Je suis un enfant",
+    "ongletPro": "Professionnel",
+    "identifiantEnfant": "Ton identifiant",
+    "aideEnfant": "Les 3 premières lettres de ton nom de famille, suivies de ta date de naissance (jour, mois, année).",
+    "exempleEnfant": "Ex : DUP12032015",
+    "identifiant": "Identifiant",
+    "motDePasse": "Mot de passe",
+    "seConnecter": "Se connecter"
+  },
+
+  "fiches": {
+    "titre": "Quel album veux-tu ouvrir ?",
+    "consigne": "Choisis un séjour à l'Idef.",
+    "monSejour": "Mon séjour à l'Idef",
+    "mere": "Fiche de ma mère, {prenom} {nom}",
+    "pere": "Fiche de mon père, {prenom} {nom}",
+    "enfant": "Fiche de mon enfant, {prenom} {nom}"
+  },
+
+  "album": {
+    "titre": "Album numérique",
+    "bonjour": "Bonjour {prenom} !",
+    "monPremierSouvenir": "Mon premier souvenir",
+    "premierAbsent": "Ton premier souvenir n'a pas encore été raconté.",
+    "phrasePremier": "À mon arrivée à l'Idef, j'ai été accueilli par {encadrant}.",
+    "mesSouvenirs": "Mes souvenirs",
+    "pendantCeTemps": "Et pendant ce temps, à l'Idef…",
+    "souvenirsGroupe": "Mes souvenirs de groupe",
+    "souvenirsIdef": "Les souvenirs de tout l'Idef",
+    "aucunSouvenir": "Pas encore de souvenir ici."
+  },
+
+  "accueilPro": {
+    "administration": "Admin",
+    "bonjour": "Bonjour {prenom}",
+    "question": "Quel souvenir allons-nous faire vivre ?",
+    "raconter": "Raconter un souvenir",
+    "rechercher": "Rechercher",
+    "nomEnfant": "Nom de l'enfant",
+    "aideNom": "Si ce champ est rempli, les autres critères sont facultatifs et seules les fiches enfants sont recherchées.",
+    "debut": "Début de période",
+    "fin": "Fin de période",
+    "boutonRechercher": "Rechercher",
+    "criteresIncomplets": "Sans nom d'enfant, l'unité et les deux dates sont obligatoires.",
+    "resultatsEnfants": "Fiches enfants",
+    "resultatsSouvenirs": "Souvenirs",
+    "aucunResultat": "Aucun résultat."
+  },
+
+  "selecteur": {
+    "structure": "Structure",
+    "unite": "Unité",
+    "choisir": "Choisir…",
+    "choisirUnite": "Choisir une unité…",
+    "toutIdef": "Tout l'Idef",
+    "toutesUnites": "Toutes les unités"
+  },
+
+  "encadrants": {
+    "rechercher": "Rechercher un encadrant",
+    "troisCaracteres": "Saisissez au moins 3 caractères.",
+    "aucun": "Aucun encadrant trouvé."
+  },
+
+  "enfants": {
+    "rechercher": "Rechercher un enfant",
+    "aucun": "Aucun enfant présent pour ces critères.",
+    "selectionnes": "{n} enfant(s) sélectionné(s)"
+  },
+
+  "medias": {
+    "ajouter": "Ajouter des médias",
+    "glisserDeposer": "Glissez-déposez vos fichiers ici, ou touchez pour les choisir",
+    "ajoutPlusTard": "Ajout possible plus tard",
+    "voirTout": "Voir tout ({n})",
+    "reduire": "Réduire",
+    "compte": { "un": "{n} média", "plusieurs": "{n} médias" }
+  },
+
+  "souvenir": {
+    "titrePremier": "Mon premier souvenir",
+    "titreAlbumVie": "Mon album de vie"
+  },
+
+  "ficheEnfant": {
+    "titre": "Fiche enfant",
+    "changerPhoto": "Changer la photo",
+    "neLe": "Né le {date}",
+    "medias": { "un": "{n} média dans son album", "plusieurs": "{n} médias dans son album" },
+    "duree": "{duree} à l'IDEF",
+    "enfantIdef": "Enfant à l'IDEF",
+    "ancienEnfant": "Ancien enfant accueilli",
+    "droitImage": "Droit à l'image",
+    "pasDroitImage": "Pas de droit à l'image",
+    "confirmerDroitImage": "Modifier le droit à l'image de cet enfant ?",
+    "verrouille": "Cet enfant a quitté l'Idef depuis plus d'un mois : seul un administrateur peut modifier son dossier.",
+    "verrouilleAdmin": "Cet enfant a quitté l'Idef depuis plus d'un mois : son dossier n'est modifiable que par les administrateurs.",
+    "ajouterSouvenir": "Ajouter un souvenir",
+    "voirAlbum": "Voir l'album numérique",
+    "scannerAlbumVie": "Scanner l'album de vie",
+    "modifierAlbumVie": "Modifier l'album de vie",
+    "raconterPremier": "Raconter le premier souvenir",
+    "modifierPremier": "Modifier le premier souvenir",
+    "parcours": "Son parcours",
+    "arrivee": "Arrivée à l'Idef",
+    "depart": "Départ de l'Idef",
+    "uniteParcours": "{unite} ({structure})"
+  },
+
+  "premier": {
+    "titre": "Mon premier souvenir",
+    "plan": "Plan de l'Idef",
+    "aucunPlan": "Aucun plan de l'Idef n'a encore été enregistré.",
+    "changerPlan": "Changer de plan",
+    "choisirPlan": "Choisir le plan",
+    "aidePlan": "Le nouveau plan sera proposé par défaut pour tous les nouveaux enfants.",
+    "encadrantAccueil": "Encadrant d'accueil",
+    "description": "Description",
+    "placeholderDescription": "Racontez l'arrivée de l'enfant…",
+    "apercu": "Aperçu"
+  },
+
+  "ficheSouvenir": {
+    "titre": "Souvenir",
+    "modifier": "Modifier",
+    "encadrants": "Encadrants",
+    "unites": "Unités présentes",
+    "enfants": "Enfants",
+    "lesSouvenirs": "Les souvenirs",
+    "confirmerSuppression": "Mettre ce média à la corbeille ? Un administrateur pourra le restaurer pendant un mois.",
+    "retoucher": "Retoucher (flou, cadrage, rotation)"
+  },
+
+  "retouche": {
+    "titre": "Retoucher la photo",
+    "explication": "Vous repartez de la photo d'origine, non floutée : ajoutez, déplacez ou retirez des zones de flou, puis enregistrez.",
+    "enregistrement": "Enregistrement…"
+  },
+
+  "creation": {
+    "selectionTitre": "Choisir les médias",
+    "selectionConsigne": "Choisissez les photos, vidéos, sons ou documents de ce souvenir.",
+    "choisirFichiers": "Choisir des fichiers",
+    "ajouterFichiers": "Ajouter des fichiers",
+    "mediasChoisis": { "un": "{n} média choisi", "plusieurs": "{n} médias choisis" },
+    "continuer": "Continuer avec la sélection",
+    "continuerSansMedia": "Continuer sans média",
+    "nouvelEvenement": "Nouvel événement",
+    "titre": "Titre de l'événement",
+    "placeholderTitre": "Journée en forêt",
+    "description": "Description de l'événement",
+    "placeholderDescription": "Décrivez l'événement, son déroulé, les temps forts",
+    "date": "Date",
+    "encadrants": "Encadrants",
+    "enfants": "Enfants",
+    "medias": "Médias",
+    "titreMedia": "Titre (facultatif)",
+    "descriptionMedia": "Description (facultative)",
+    "taguerEnfants": "Taguer des enfants",
+    "enfantsTagues": { "un": "{n} enfant", "plusieurs": "{n} enfants" },
+    "creer": "Créer l'événement",
+    "creationEnCours": "Création du souvenir…",
+    "envoiEnCours": "Envoi des médias… {index} / {total}",
+    "envoiIncomplet": "Le souvenir a été créé, mais certains médias n'ont pas pu être envoyés. Vous pourrez les ajouter depuis sa fiche."
+  },
+
+  "edition": {
+    "titreMedia": "Titre du média",
+    "partager": "Partager",
+    "telechargerAlbum": "Télécharger l'album",
+    "nomArchive": "album",
+    "reinitialiser": "Réinitialiser",
+    "apercuImpossible": "Aperçu impossible pour « {nom} » : l'image sera envoyée telle quelle.",
+    "onglets": {
+      "rogner": "Rogner",
+      "flouter": "Flouter",
+      "pivoter": "Pivoter"
+    },
+    "rogner": {
+      "titre": "Rogner la photo",
+      "consigne": "Choisissez un cadrage centré. L'original reste conservé.",
+      "original": "Original",
+      "carre": "Carré",
+      "quatreTiers": "4 : 3"
+    },
+    "flouter": {
+      "titre": "Flouter une personne",
+      "consigne": "Touchez un visage sur la photo pour le masquer.",
+      "deplacer": "Déplacez ensuite la zone.",
+      "intensite": "Intensité du flou",
+      "taille": "Taille de la zone sélectionnée",
+      "supprimer": "Supprimer cette zone"
+    },
+    "pivoter": {
+      "titre": "Pivoter la photo",
+      "consigne": "Orientation actuelle : {angle}°. Chaque appui ajoute 90°.",
+      "bouton": "Pivoter de 90°"
+    }
+  },
+
+  "admin": {
+    "titre": "Administration",
+    "onglets": {
+      "enfants": "Enfants",
+      "comptes": "Professionnels",
+      "organigramme": "Organigramme",
+      "corbeille": "Corbeille",
+      "import": "Import Sil'Age",
+      "qrcode": "QR code"
+    },
+    "rechercher": "Rechercher…",
+    "prenom": "Prénom",
+    "nom": "Nom",
+    "droitImage": "Droit à l'image",
+    "confirmerSuppression": "Supprimer définitivement cet élément ?",
+    "nouvelleStructure": "Nouvelle structure",
+    "nouvelleUnite": "Nouvelle unité",
+    "comptes": {
+      "creer": "Créer un compte professionnel",
+      "identifiant": "Identifiant de connexion",
+      "motDePasse": "Mot de passe",
+      "nouveauMotDePasse": "Nouveau mot de passe (laisser vide pour ne pas changer)",
+      "aideMotDePasse": "8 caractères minimum.",
+      "role": "Rôle",
+      "actif": "Compte actif",
+      "unites": "Unités ({n})",
+      "sansMotDePasse": "Sans mot de passe"
+    },
+    "enfants": {
+      "creer": "Ajouter un enfant / un séjour",
+      "dateNaissance": "Date de naissance",
+      "nomPere": "Nom du père",
+      "nomMere": "Nom de la mère",
+      "placeholderParent": "Prénom Nom",
+      "dateArrivee": "Date d'arrivée",
+      "dateDepart": "Date de départ",
+      "identifiantConnexion": "Identifiant de connexion : {identifiant}",
+      "enregistrerIdentite": "Enregistrer l'identité",
+      "enregistrerDates": "Enregistrer les dates",
+      "ajouterUnite": "Ajouter un changement d'unité",
+      "voirFiche": "Voir la fiche"
+    },
+    "liens": {
+      "titre": "Liens familiaux",
+      "aucun": "Aucun parent ni enfant lié.",
+      "role": { "mere": "Mère", "pere": "Père" },
+      "enfantDe": { "mere": "Enfant (elle est sa mère)", "pere": "Enfant (il est son père)" },
+      "retirer": "Retirer ce lien",
+      "confirmerSuppression": "Retirer ce lien familial ?",
+      "suggestions": "Suggestions d'après les noms du père et de la mère. Vérifiez qu'il s'agit bien de la même personne avant de confirmer.",
+      "confirmer": "Confirmer",
+      "sens": "Type de lien",
+      "sensOptions": {
+        "mere": "Sa mère est…",
+        "pere": "Son père est…",
+        "enfant_mere": "Elle est la mère de…",
+        "enfant_pere": "Il est le père de…"
+      },
+      "rechercher": "Rechercher un enfant ou ancien enfant…"
+    },
+    "corbeille": {
+      "explication": "Les médias supprimés restent ici un mois avant d'être effacés définitivement.",
+      "vide": "La corbeille est vide.",
+      "supprimeLe": "Supprimé le {date} par {par}",
+      "definitifLe": "Effacement définitif le {date}",
+      "restaurer": "Restaurer"
+    },
+    "import": {
+      "explication": "Importez un export CSV de Sil'Age (séparateur « ; », encodage UTF-8). Les comptes existants sont mis à jour, aucun n'est supprimé. Les comptes adultes importés n'ont pas de mot de passe : définissez-le dans l'onglet Professionnels. Format attendu :",
+      "importer": "Importer",
+      "explicationLiens": "Les colonnes id_silage_pere et id_silage_mere relient directement un enfant à son parent, ancien enfant de l'Idef, par son id Sil'Age. Les colonnes nom_pere et nom_mere ne créent aucun lien : elles servent seulement à proposer des suggestions dans l'onglet Enfants.",
+      "rapport": "{enfants} enfant(s) traité(s), {sejours_crees} séjour(s) créé(s), {adultes} adulte(s) traité(s), {liens_crees} lien(s) familial(aux) créé(s).",
+      "erreurLigne": "Ligne {ligne} : {message}"
+    },
+    "qrcode": {
+      "explication": "Imprimez ce QR code pour donner accès à l'application.",
+      "alt": "QR code de l'application",
+      "png": "Télécharger en PNG",
+      "svg": "Télécharger en SVG"
+    }
+  },
+
+  "erreurs": {
+    "reseau": "Connexion impossible. Vérifiez votre accès à internet.",
+    "erreur_serveur": "Une erreur est survenue. Réessayez plus tard.",
+    "non_connecte": "Votre session a expiré. Reconnectez-vous.",
+    "acces_refuse": "Vous n'avez pas accès à cette page.",
+    "introuvable": "Élément introuvable.",
+    "requete_invalide": "Requête invalide.",
+    "champ_requis": "Un champ obligatoire est vide.",
+    "date_invalide": "Date invalide.",
+    "doublon": "Cet élément existe déjà.",
+    "element_utilise": "Impossible de supprimer : cet élément est encore utilisé.",
+    "identifiant_invalide": "Identifiant invalide : 3 lettres de ton nom puis ta date de naissance, par exemple DUP12032015.",
+    "identifiant_inconnu": "Cet identifiant n'existe pas. Vérifie ton nom et ta date de naissance.",
+    "identifiants_invalides": "Identifiant ou mot de passe incorrect.",
+    "trop_de_tentatives": "Trop de tentatives. Réessayez dans quelques minutes.",
+    "dossier_verrouille": "Cet enfant a quitté l'Idef depuis plus d'un mois : seul un administrateur peut modifier son dossier.",
+    "titre_requis": "Le titre est obligatoire.",
+    "date_requise": "La date est obligatoire.",
+    "encadrant_requis": "Choisissez au moins un encadrant.",
+    "unite_requise": "Choisissez une unité.",
+    "fichier_manquant": "Aucun fichier envoyé.",
+    "fichier_trop_volumineux": "Fichier trop volumineux (limite : {limiteMo} Mo).",
+    "image_invalide": "Ce fichier n'est pas une image lisible.",
+    "criteres_recherche_incomplets": "Sans nom d'enfant, l'unité et les deux dates sont obligatoires.",
+    "mot_de_passe_trop_court": "Le mot de passe doit contenir au moins 8 caractères.",
+    "csv_invalide": "Fichier CSV illisible : {message}",
+    "lien_invalide": "Un enfant ne peut pas être son propre parent."
+  }
+}

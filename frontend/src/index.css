@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Couleurs de l'application, utilisables comme classes Tailwind : bg-primaire, text-primaire-fonce… */
+@theme {
+  --color-primaire: #e0694f;
+  --color-primaire-fonce: #c2523a;
+  --color-primaire-clair: #fdeee9;
+  --color-secondaire: #2f5d62;
+  --color-secondaire-clair: #e3efef;
+}

@@ -1,0 +1,27 @@
+# Environnement de développement : rechargement à chaud du backend et du frontend.
+services:
+  db:
+    ports:
+      - "${PORT_DB:-5432}:5432"
+
+  backend:
+    build:
+      target: dev
+    environment:
+      NODE_ENV: development
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    ports:
+      - "${PORT_BACKEND:-3000}:3000"
+
+  frontend:
+    build:
+      target: dev
+    environment:
+      VITE_PROXY_CIBLE: http://backend:3000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "${PORT_FRONTEND:-5173}:5173"
